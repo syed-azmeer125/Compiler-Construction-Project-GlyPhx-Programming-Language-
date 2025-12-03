@@ -1,0 +1,4 @@
+repeat 5 times
+    #this is a comment
+    show "Hi\nAzmeer"
+end

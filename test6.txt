@@ -1,0 +1,10 @@
+action greet()
+    show "Hello from greet"
+end
+
+action add2(x, y)
+    give x + y
+end
+
+show add2(5, 7)
+show greet()

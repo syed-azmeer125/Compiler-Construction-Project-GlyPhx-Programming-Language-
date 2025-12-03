@@ -1,0 +1,4 @@
+make message :: "Hello World"
+make charmsg :: "M"
+show message
+show charmsg

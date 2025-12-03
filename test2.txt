@@ -1,0 +1,7 @@
+make number limit :: 5.5
+make number counter :: 0
+
+repeat counter <= limit
+    show counter
+    counter :: counter + 1
+end

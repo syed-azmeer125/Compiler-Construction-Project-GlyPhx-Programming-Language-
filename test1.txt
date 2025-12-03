@@ -1,0 +1,11 @@
+action square(n)
+    give n * n
+end
+
+show square(6)
+
+when 5 > 3
+    show "Five is greater"
+otherwise
+    show "Impossible"
+end
